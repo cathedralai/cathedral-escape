@@ -5,6 +5,7 @@
   <a href="https://cathedral.computer/escape-room/"><strong>Start a room</strong></a>&ensp;·&ensp;<a href="#get-started">Get started</a>&ensp;·&ensp;<a href="#how-you-earn">How you earn</a>&ensp;·&ensp;<a href="#the-cathedral-map">Other repositories</a>
 </p>
 <p align="center"><sub>Bittensor SN94&ensp;·&ensp;AMD SEV-SNP&ensp;·&ensp;gVisor&ensp;·&ensp;12 November 2026</sub></p>
+<p align="center"><sub><a href="https://cathedral.computer">cathedral.computer</a>&ensp;·&ensp;<a href="https://x.com/cathedralhq">X (@cathedralhq)</a></sub></p>
 
 <br>
 
